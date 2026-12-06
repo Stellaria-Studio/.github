@@ -42,20 +42,21 @@ Stellaria Studio currently operates as an independent collaboration rather than 
 
 ## Stellaria Compute
 
-Four primary lines share one evolving compute foundation.
+Our product and research lines share one evolving compute foundation, centered on BasicX.
 
 | Line | Direction |
 | --- | --- |
-| **[Basic Series](https://stellaria-studio.com/products/basic-series.html)** | Realtime creation and unified compute. Basic is the compute-first realtime engine and editor/runtime; BasicX, SPX and StSL provide reusable compute, operator, precision and GPU-language layers. |
-| **[Synaeris](https://stellaria-studio.com/products/synaeris.html)** | Our most research-intensive line: a local edge VLA / agent system connecting observation, memory, world modelling and action for long-horizon interactive tasks under constrained hardware. |
-| **[Veyra](https://stellaria-studio.com/products/veyra.html)** | The next visual generation and production line, inheriting ArtXpert research and moving toward fast single-step generation, specialized-content generation, controllable editing and reusable production workflows. |
-| **[Auralis](https://stellaria-studio.com/products/auralis.html)** | A BasicX-powered unified high-performance audio workstation. Auralis One is the current product direction: bringing realtime and offline voice, singing, TTS / SVC, model and asset workflows into one coherent experience with less duplicated runtime and storage. |
+| **[Basic Series](https://stellaria-studio.com/compute.html#family-basic)** | Realtime creation and unified compute. BasicX is the unified compute foundation; Basic extends the same foundation into realtime rendering, physics and interactive worlds, with SPX and StSL providing shared execution and GPU-language layers. |
+| **[Synaeris NEXT](https://stellaria-studio.com/compute.html#family-synaeris)** | Our multimodal model research line: a local edge VLA / agent system connecting observation, memory, world modelling and action for long-horizon interactive tasks under constrained hardware. |
+| **[Xural](https://stellaria-studio.com/compute.html#family-xural)** | Visual creation and neural rendering: ArtXpert for agent-assisted scene creation and asset generation, View for multi-view generation, NR for neural rendering, and PRO+ for joint super-resolution, ray reconstruction and anti-aliasing. |
+| **[Horizon Project](https://stellaria-studio.com/compute.html#family-silicon)** | Long-term systems and silicon research, connecting Stellaria OS with the Aster RISC-V CPU architecture and exploring hardware–software co-design for efficient computing. |
+| **[Link](https://stellaria-studio.com/compute.html#family-link)** | Secure connectivity and trusted collaboration, from Link Core network infrastructure and Link 1 to agent authorization and trusted execution through the AXR SDK. |
 
 ### Basic Series
 
-Basic Series is the shared systems layer rather than a collection of isolated tools.
+Basic Series is the shared systems layer centered on BasicX rather than a collection of isolated tools.
 
-- **Basic** — a compute-first realtime engine, editor and runtime for modern interactive graphics and creator workflows.
+- **Basic** — a compute-first realtime engine, editor and runtime built on the same compute foundation as BasicX for interactive graphics and creator workflows.
 - **BasicX** — the unified compute platform for heterogeneous execution, scheduling, inference, training and multi-task workloads.
 - **SPX** — the operator, kernel and precision layer, including Stellaria precision profiles and device-qualified execution paths.
 - **StSL** — Stellaria's GPU shading / compute language and compiler toolchain.
@@ -69,10 +70,10 @@ BasicX, SPX and StSL are designed to be reused across product lines rather than 
 ```text
 Research · models · kernels · systems
                   ↓
-              Basic Series
+     Basic Series ↔ Horizon Project
       Basic · BasicX · SPX · StSL
                   ↓
-      Synaeris · Veyra · Auralis
+       Synaeris · Xural · Link
                   ↓
       real products & creative work
                   ↓

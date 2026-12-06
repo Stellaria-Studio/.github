@@ -49,7 +49,7 @@
     </g>
 
     <g stroke="#7188ce" stroke-opacity=".40" fill="none" stroke-width="1.4">
-      <path d="M848 180L737 86M848 180L1018 95M848 180L1037 193M848 180L957 285M848 180L702 269"/>
+      <path d="M848 180L737 86M848 180L877 64M848 180L1018 95M848 180L1037 193M848 180L957 285M848 180L702 269"/>
       <path d="M737 86L1018 95" stroke-opacity=".14"/>
       <path d="M702 269L957 285" stroke-opacity=".14"/>
     </g>
@@ -65,17 +65,21 @@
       <text x="737" y="57" text-anchor="middle" fill="#eef2ff" font-size="15" font-weight="700">Basic Series</text>
       <text x="737" y="119" text-anchor="middle" fill="#7f8aa3" font-size="11">REALTIME · COMPUTE</text>
 
+      <circle cx="877" cy="64" r="7" fill="#b5c5ff"/><circle cx="877" cy="64" r="16" fill="none" stroke="#6f88d8" opacity=".4"/>
+      <text x="877" y="35" text-anchor="middle" fill="#eef2ff" font-size="15" font-weight="700">Link</text>
+      <text x="877" y="99" text-anchor="middle" fill="#7f8aa3" font-size="11">CONNECTIVITY</text>
+
       <circle cx="1018" cy="95" r="7" fill="#b5c5ff"/><circle cx="1018" cy="95" r="16" fill="none" stroke="#6f88d8" opacity=".4"/>
       <text x="1018" y="65" text-anchor="middle" fill="#eef2ff" font-size="15" font-weight="700">Synaeris</text>
       <text x="1018" y="128" text-anchor="middle" fill="#7f8aa3" font-size="11">VLA · AGENT</text>
 
       <circle cx="1037" cy="193" r="7" fill="#b5c5ff"/><circle cx="1037" cy="193" r="16" fill="none" stroke="#6f88d8" opacity=".4"/>
-      <text x="1080" y="189" fill="#eef2ff" font-size="15" font-weight="700">Veyra</text>
+      <text x="1080" y="189" fill="#eef2ff" font-size="15" font-weight="700">Xural</text>
       <text x="1080" y="208" fill="#7f8aa3" font-size="11">VISUAL</text>
 
       <circle cx="957" cy="285" r="7" fill="#b5c5ff"/><circle cx="957" cy="285" r="16" fill="none" stroke="#6f88d8" opacity=".4"/>
-      <text x="957" y="323" text-anchor="middle" fill="#eef2ff" font-size="15" font-weight="700">Auralis</text>
-      <text x="957" y="341" text-anchor="middle" fill="#7f8aa3" font-size="11">AUDIO</text>
+      <text x="957" y="323" text-anchor="middle" fill="#eef2ff" font-size="15" font-weight="700">Horizon Project</text>
+      <text x="957" y="341" text-anchor="middle" fill="#7f8aa3" font-size="11">SYSTEMS · SILICON</text>
 
       <circle cx="702" cy="269" r="7" fill="#d5c1ff"/><circle cx="702" cy="269" r="16" fill="none" stroke="#8c72c7" opacity=".42"/>
       <text x="702" y="307" text-anchor="middle" fill="#f2eaff" font-size="15" font-weight="700">Worlds</text>
